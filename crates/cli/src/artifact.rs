@@ -164,7 +164,7 @@ mod tests {
         let test = run_artifact_command(&test_command, &ports);
         assert_eq!(test.status, ExitStatus::ScenarioFailure);
         assert!(test.stdout.starts_with(b"[") && test.stdout.ends_with(b"]"));
-        assert!(test.stderr.is_empty());
+        assert_eq!(test.stderr, [] as [u8; 0]);
         assert!(ports.seen.borrow()[0].contains("smoke"));
 
         let explain = Command::Explain {
@@ -283,7 +283,7 @@ mod tests {
         fatal.fail_execute.set(true);
         let fatal_output = run_artifact_command(&analyze, &fatal);
         assert_eq!(fatal_output.status, ExitStatus::IoFailure);
-        assert!(!fatal_output.stderr.is_empty());
+        assert_ne!(fatal_output.stderr, [] as [u8; 0]);
     }
 
     struct FakePorts {

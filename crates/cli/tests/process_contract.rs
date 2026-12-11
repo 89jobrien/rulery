@@ -649,7 +649,7 @@ fn analyze_at_is_recorded_in_the_report() {
 fn sarif_emits_one_log_and_is_not_a_rulery_envelope() {
     let observed = run(&["check", FIXTURE, "--frozen", "--format", "sarif"]);
     assert_eq!(observed.code, 0);
-    assert!(observed.stderr.is_empty());
+    assert_eq!(observed.stderr, "");
     let log = one_json_value("check --format sarif", &observed.stdout);
     assert_eq!(
         log.get("version").and_then(serde_json::Value::as_str),
@@ -718,7 +718,7 @@ fn explain_keeps_case_data_in_process_memory_only() {
         "json",
     ]);
     assert_eq!(observed.code, 0);
-    assert!(observed.stderr.is_empty());
+    assert_eq!(observed.stderr, "");
     assert!(!observed.stdout.is_empty(), "explain produced no trace");
     assert_eq!(
         snapshot(&copy),

@@ -750,6 +750,6 @@ mod tests {
         assert_eq!(format_of(&json), Format::Json);
         assert!(!Format::Human.is_machine());
         assert!(Format::Json.is_machine());
-        assert!(!execution.artifact.is_empty());
+        assert_ne!(execution.artifact, [] as [u8; 0]);
     }
 }

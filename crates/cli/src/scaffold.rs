@@ -54,8 +54,7 @@ pub fn derive_identity(destination: &Path) -> String {
         .as_deref()
         .and_then(Path::file_name)
         .or_else(|| destination.file_name())
-        .map(|name| name.to_string_lossy().into_owned())
-        .unwrap_or_default();
+        .map_or_else(String::new, |name| name.to_string_lossy().into_owned());
 
     let mut identity = String::with_capacity(name.len());
     for character in name.chars().flat_map(char::to_lowercase) {
