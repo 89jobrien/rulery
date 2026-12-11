@@ -158,28 +158,50 @@ macro_rules! define_typed_id {
     };
 }
 
-define_typed_id!(/// Package identity.
-    PackageId);
-define_typed_id!(/// Decision identity.
-    DecisionId);
-define_typed_id!(/// Rule identity.
-    RuleId);
-define_typed_id!(/// Vocabulary type identity.
-    TypeId);
-define_typed_id!(/// Predicate identity.
-    PredicateId);
-define_typed_id!(/// Action identity.
-    ActionId);
-define_typed_id!(/// Scenario identity.
-    ScenarioId);
-define_typed_id!(/// Escalation destination identity.
-    EscalationId);
-define_typed_id!(/// Source document identity.
-    SourceId);
-define_typed_id!(/// Root fact identity.
-    FactRootId);
-define_typed_id!(/// Outcome reason identity.
-    ReasonCode);
+define_typed_id!(
+    /// Package identity.
+    PackageId
+);
+define_typed_id!(
+    /// Decision identity.
+    DecisionId
+);
+define_typed_id!(
+    /// Rule identity.
+    RuleId
+);
+define_typed_id!(
+    /// Vocabulary type identity.
+    TypeId
+);
+define_typed_id!(
+    /// Predicate identity.
+    PredicateId
+);
+define_typed_id!(
+    /// Action identity.
+    ActionId
+);
+define_typed_id!(
+    /// Scenario identity.
+    ScenarioId
+);
+define_typed_id!(
+    /// Escalation destination identity.
+    EscalationId
+);
+define_typed_id!(
+    /// Source document identity.
+    SourceId
+);
+define_typed_id!(
+    /// Root fact identity.
+    FactRootId
+);
+define_typed_id!(
+    /// Outcome reason identity.
+    ReasonCode
+);
 
 /// One validated segment of a fact path.
 #[derive(Clone, Debug, Eq, Hash, Ord, PartialEq, PartialOrd, Serialize)]

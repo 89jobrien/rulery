@@ -564,10 +564,16 @@ macro_rules! normalized_path_type {
     };
 }
 
-normalized_path_type!(/// Path to a source file inside a package.
-    SourcePath, "source path");
-normalized_path_type!(/// Canonical local location of an imported package.
-    NormalizedSourceLocation, "source location");
+normalized_path_type!(
+    /// Path to a source file inside a package.
+    SourcePath,
+    "source path"
+);
+normalized_path_type!(
+    /// Canonical local location of an imported package.
+    NormalizedSourceLocation,
+    "source location"
+);
 
 fn is_normalized_relative_path(value: &str) -> bool {
     !value.is_empty()
