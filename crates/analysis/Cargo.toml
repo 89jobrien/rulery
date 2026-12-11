@@ -20,7 +20,7 @@ serde_json = "1.0"
 # `html_reports` is deliberately off: it pulls `plotters` and a browser `web-sys` tree in for
 # charts nobody reads here, and these benches exist to answer one scaling question, not to be
 # compared across commits.
-criterion = "0.7"
+criterion = "0.8"
 
 [[bench]]
 name = "partition_scaling"
