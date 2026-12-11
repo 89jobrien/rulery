@@ -1,0 +1,55 @@
+rust:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/**"]
+analysis:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/analysis/**"]
+cli:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/cli/**"]
+compiler:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/compiler/**"]
+contracts:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/contracts/**"]
+diagnostics:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/diagnostics/**"]
+emit:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/emit/**"]
+engine:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/engine/**"]
+ir:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/ir/**"]
+macros:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/macros/**"]
+scenarios:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/scenarios/**"]
+store:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/store/**"]
+syntax:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/syntax/**"]
+vocabulary:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/vocabulary/**"]
+ci:
+  - changed-files:
+      - any-glob-to-any-file: [".github/workflows/**", ".github/actions/**"]
+docs:
+  - changed-files:
+      - any-glob-to-any-file: ["**/*.md"]
+deps:
+  - changed-files:
+      - any-glob-to-any-file:
+          ["Cargo.toml", "Cargo.lock", "crates/*/Cargo.toml"]
+tests:
+  - changed-files:
+      - any-glob-to-any-file: ["tests/**", "crates/*/tests/**"]
